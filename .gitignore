@@ -1,0 +1,10 @@
+# Database credentials
+config/database.php
+
+# Uploaded user files
+uploads/*
+
+# Log files
+*.log
+/uploads/*
+!/uploads/.htaccess
